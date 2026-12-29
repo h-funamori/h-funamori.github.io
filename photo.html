@@ -32,7 +32,7 @@ h1{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:200;font
 #photo{border-top:1px solid #b5b5b5;padding-block:clamp(44px,6vw,72px)}#photo h2{margin-bottom:10px}#photo .hint{margin:0 0 28px;font-size:13px;color:#707070}
 .ph3{columns:3;column-gap:28px}.ph3 figure{break-inside:avoid;margin:0 0 28px}.ph3 button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.ph3 img{display:block;width:100%;height:auto}.ph3 figcaption{display:none}#lb p>*{display:block}#lb b{font-weight:400;font-size:18px;margin-bottom:4px;letter-spacing:.12em;color:#222}#lb span{font-size:14px;line-height:1.8;color:#444}#lb small{font-size:12px;color:#707070}
 @media(max-width:860px){.ph3{columns:2;column-gap:16px}.ph3 figure{margin-bottom:16px}}@media(max-width:480px){.ph3{column-gap:12px}.ph3 figure{margin-bottom:12px}}
-#lb{border:0;padding:0;background:none;max-width:94vw;max-height:94vh;text-align:center}#lb::backdrop{background:rgba(255,255,255,.96)}#lb img{display:block;max-width:94vw;max-height:70vh;width:auto;height:auto;margin:auto}#lb p{margin:16px 12px 6px;font-size:13px}#lb button{border:0;background:none;font:inherit;color:#333;min-height:44px;padding:0 20px;cursor:pointer}
+#lb{outline:0;border:0;padding:0 0 10px;background:none;max-width:94vw;max-height:94vh;text-align:center}#lb::backdrop{background:#fff}#lb img{display:block;max-width:94vw;max-height:70vh;width:auto;height:auto;margin:auto}#lb p{margin:16px 12px 6px;font-size:13px}#lb button{margin-top:12px;border:1px solid #999;background:none;font:inherit;color:#333;min-height:44px;padding:0 28px;cursor:pointer}#lb button:focus-visible{outline:2px solid #222;outline-offset:3px}
 </style>
 <header><div><h1><a href="./index.html">舟守はるな</a></h1><p lang="en">Haruna Funamori</p>
 <p>ライター・リポーター<br><span lang="en">Born in Yokohama, 2004</span></p></div>
@@ -78,8 +78,8 @@ footer{padding-block:20px 48px;font-size:13px;color:#707070}
 <figure><button type="button" aria-label="日暮れの空に灯る街灯（写真を大きく見る）"><img src="img/photo/lamp.jpg" width="1600" height="1200" loading="lazy" alt="日暮れの空に灯る街灯"></button><figcaption><small>2026.4</small></figcaption></figure>
 <figure><button type="button" aria-label="夜になる前の空と光る道路標識（写真を大きく見る）"><img src="img/photo/sign.jpg" width="1600" height="1200" loading="lazy" alt="夜になる前の空と光る道路標識"></button><figcaption><small>2026.4</small></figcaption></figure>
 </div></section>
-<dialog id="lb"><img alt=""><p></p><button type="button">閉じる</button></dialog>
-<script>{const d=document.getElementById('lb'),i=d.querySelector('img');document.querySelectorAll('.ph3 button').forEach(b=>b.addEventListener('click',()=>{const m=b.querySelector('img');i.src=m.src;i.alt=m.alt;d.querySelector('p').innerHTML=b.nextElementSibling?.innerHTML||'';d.showModal()}));d.addEventListener('click',e=>{if(e.target!==i)d.close()})}</script>
+<dialog id="lb" tabindex="-1" autofocus><img alt=""><p></p><button type="button">閉じる</button></dialog>
+<script>{const d=document.getElementById('lb'),i=d.querySelector('img');document.querySelectorAll('.ph3 button').forEach(b=>b.addEventListener('click',()=>{const m=b.querySelector('img');i.src=m.src;i.alt=m.alt;d.querySelector('p').innerHTML=b.nextElementSibling?.innerHTML||'';d.showModal();d.focus()}));d.addEventListener('click',e=>{if(e.target!==i)d.close()})}</script>
 <p class="more"><a href="./index.html">記事一覧を見る</a></p>
 <footer>© 舟守はるな</footer>
 </body></html>
