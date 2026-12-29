@@ -23,6 +23,7 @@ header>img{grid-column:1/-1;display:block;width:100%;height:auto;aspect-ratio:2/
 @media(min-width:641px){header>div+div{align-self:end}header .sns{justify-content:flex-end;margin:0 0 -9px}}
 .more{width:min(1080px,100% - 48px);margin:0 auto clamp(52px,7vw,84px);text-align:center}.more a{display:inline-block;border:1px solid #b5b5b5;padding:13px 40px;text-decoration:none}.more a:hover{border-color:#111}
 .sns{align-items:center}.sns a.pf{background:#222;color:#fff;padding:0 24px;line-height:42px;letter-spacing:.08em}.sns a.pf:hover{background:#555;text-decoration:none}@media(min-width:641px){header .sns{margin-bottom:0}}
+.more{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.more a{min-width:220px}
 </style>
 <header><div><h1>舟守はるな</h1><p lang="en">Haruna Funamori</p>
 <p>ライター・リポーター<br><span lang="en">Born in Yokohama, 2004</span></p></div>
@@ -95,7 +96,7 @@ dl{display:grid;grid-template-columns:minmax(0,6em) minmax(0,1fr);gap:14px 28px;
 #profile h2{margin-bottom:28px}#profile h3{font-size:16px;font-weight:400;letter-spacing:.08em;margin:44px 0 18px}#profile dl{gap:22px 28px}dd p{margin:0}dd p+p{margin-top:6px}@media(max-width:640px){#profile dl{grid-template-columns:4.2em minmax(0,1fr);gap:20px 14px}}
 footer{padding-block:20px 48px;font-size:13px;color:#707070}
 </style>
-<p class="more"><a href="profile.html">プロフィールを見る</a></p>
+<p class="more"><a href="profile.html">プロフィールを見る</a><a href="profile.html#contact">お仕事のご依頼</a></p>
 <footer>© 舟守はるな</footer>
 <script>{const b=[...document.querySelectorAll('.tabs button')],l=[...document.querySelectorAll('.g li')];b.forEach(x=>x.addEventListener('click',()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));l.forEach(i=>i.hidden=x.dataset.g!=='all'&&i.dataset.g!==x.dataset.g)}))}</script>
 </body></html>
